@@ -5,6 +5,6 @@
 
 ---
 
-* I know what to do now!
+* [[I know what to do now!|Step 2]]
 * I still don't know ☹
 * It still feels too hard or like to much
